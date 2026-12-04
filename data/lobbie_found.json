@@ -99,11 +99,6 @@
   "first_seen": "2026-10-22",
   "title": "Edificio en venta"
  },
- "407551": {
-  "url": "https://app.lobbieapp.com/inmueble/1i1P",
-  "first_seen": "2026-10-22",
-  "title": "Local en venta"
- },
  "407828": {
   "url": "https://app.lobbieapp.com/inmueble/1i5s",
   "first_seen": "2026-10-22",
@@ -208,5 +203,10 @@
   "url": "https://app.lobbieapp.com/inmueble/1inp",
   "first_seen": "2026-11-27",
   "title": "Local en venta"
+ },
+ "410615": {
+  "url": "https://app.lobbieapp.com/inmueble/1iop",
+  "first_seen": "2026-12-04",
+  "title": "Edificio en venta"
  }
 }
