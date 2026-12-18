@@ -89,11 +89,6 @@
   "first_seen": "2026-10-22",
   "title": "Bodega en venta"
  },
- "406839": {
-  "url": "https://app.lobbieapp.com/inmueble/1hpv",
-  "first_seen": "2026-10-22",
-  "title": "Local en venta"
- },
  "407395": {
   "url": "https://app.lobbieapp.com/inmueble/1hyt",
   "first_seen": "2026-10-22",
@@ -213,5 +208,10 @@
   "url": "https://app.lobbieapp.com/inmueble/1iq0",
   "first_seen": "2026-12-16",
   "title": "Local en arriendo y venta"
+ },
+ "410693": {
+  "url": "https://app.lobbieapp.com/inmueble/1iq5",
+  "first_seen": "2026-12-18",
+  "title": "Local en arriendo"
  }
 }
